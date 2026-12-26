@@ -1,7 +1,6 @@
 name: Test pr integration
 on:
-  pull_request:
-    types: [ synchronize, opened ]
+  workflow_dispatch:
 jobs:
 
   build:
